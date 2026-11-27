@@ -16,6 +16,8 @@
 / [Algorithms and Data Structures](https://github.com/mobiledge/algorithms/blob/master/README.md)
 / [**NeetCode 150**](https://docs.google.com/document/d/1JsGPAR1EpIuS8jVt6r1sJ1Ooa0bF4X5VDf9-mgF-xUA/)
 
+/ [**Claude Certified Architect – Foundations**](https://github.com/mobiledge/claude-certified-architect/blob/main/README.md)
+
 
 
 ## Core CS
@@ -51,10 +53,6 @@
 </details>
 
 
-
-
-## AI
-/ [Claude Certified Architect – Foundations](https://github.com/mobiledge/claude-certified-architect/blob/main/README.md)
 
 
 ## Linux & Utilities
