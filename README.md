@@ -53,6 +53,10 @@
 
 
 
+## AI
+/ [Claude Certified Architect – Foundations](https://github.com/mobiledge/claude-certified-architect/blob/main/README.md)
+
+
 ## Linux & Utilities
 
 / [**Linux**](/linux.md) 
